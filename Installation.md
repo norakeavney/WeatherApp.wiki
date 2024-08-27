@@ -7,7 +7,7 @@ Ionic CLI
 Angular CLI
 
 Clone the repository:
-git clone https://github.com/yourusername/weather-app.git
+git clone https://github.com/norakeavney/WeatherApp
 
 Navigate to the project directory:
 cd weather-app
